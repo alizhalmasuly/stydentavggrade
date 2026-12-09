@@ -11,7 +11,7 @@ st.write("Үш пән бойынша бағаларыңызды енгізіңі
 name = st.text_input("Студенттің аты-жөні")
 
 math_grade = st.number_input(
-    "Математика бағасы", min_value=0, max_value=100, value=0
+    "HTML бағасы", min_value=0, max_value=100, value=0
 )
 python_grade = st.number_input(
     "Python бағасы", min_value=0, max_value=100, value=0
