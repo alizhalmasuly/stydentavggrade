@@ -11,13 +11,13 @@ st.write("Үш пән бойынша бағаларыңызды енгізіңі
 name = st.text_input("Студенттің аты-жөні")
 
 math_grade = st.number_input(
-    "HTML бағасы", min_value=0, max_value=100, value=0
+    "Шопи апай", min_value=0, max_value=100, value=0
 )
 python_grade = st.number_input(
-    "Python бағасы", min_value=0, max_value=100, value=0
+    "Шарипа апай", min_value=0, max_value=100, value=0
 )
 web_grade = st.number_input(
-    "Web бағдарламалау бағасы", min_value=0, max_value=100, value=0
+    "Venelopa апай", min_value=0, max_value=100, value=0
 )
 
 if st.button("Орташа балды есептеу"):
